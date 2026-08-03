@@ -1,5 +1,8 @@
 package OOPS_JAVA.A;
 
+import OOPS_JAVA.access.A;
+import OOPS_JAVA.access.B;
+
 public class Main {
     public static void main(String[] args) {
 
@@ -11,7 +14,9 @@ public class Main {
         System.out.println(m1.h);
         System.out.println(m12.weight);
 
-
+      A obj =new A(5, "reddy");
+      obj.setArr(new int[5]);
+        System.out.println(1);
 
     }
 }
